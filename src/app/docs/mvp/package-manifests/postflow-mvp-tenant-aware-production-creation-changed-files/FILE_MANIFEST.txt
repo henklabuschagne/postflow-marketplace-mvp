@@ -1,0 +1,7 @@
+src/app/components/project/CreateProjectDialog.tsx
+src/app/components/dashboard/ProjectsDashboard.tsx
+src/app/lib/projectHierarchyMockData.ts
+src/app/lib/appStore.ts
+src/app/docs/mvp/MVP_Tenant_Aware_Production_Creation_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt

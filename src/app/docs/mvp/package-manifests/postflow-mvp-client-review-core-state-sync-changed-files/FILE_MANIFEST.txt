@@ -1,0 +1,6 @@
+src/app/lib/clientReviewStateService.ts
+src/app/components/layouts/ProjectDetailLayout.tsx
+src/app/components/approvals/ApprovalsPage.tsx
+src/app/docs/mvp/MVP_Client_Review_Core_State_Sync_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt

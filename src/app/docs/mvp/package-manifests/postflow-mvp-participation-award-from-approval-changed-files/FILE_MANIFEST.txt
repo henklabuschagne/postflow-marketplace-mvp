@@ -1,0 +1,5 @@
+src/app/lib/participationAwardStateService.ts
+src/app/components/approvals/ApprovalsPage.tsx
+src/app/docs/mvp/MVP_Participation_Award_From_Approval_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt

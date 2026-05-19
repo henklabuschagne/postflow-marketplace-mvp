@@ -1,0 +1,6 @@
+FILE_MANIFEST.txt
+IMPORT_EXPORT_CHECKLIST.md
+src/app/docs/mvp/MVP_Commercial_Action_History_Spec.md
+src/app/lib/commercialActionHistoryService.ts
+src/app/pages/DealRoomPage.tsx
+src/app/pages/InvestorDashboardPage.tsx

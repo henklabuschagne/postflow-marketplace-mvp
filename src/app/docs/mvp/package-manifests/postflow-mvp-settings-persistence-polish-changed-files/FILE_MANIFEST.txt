@@ -1,0 +1,5 @@
+src/app/lib/settingsPersistenceService.ts
+src/app/components/settings/SettingsPage.tsx
+src/app/docs/mvp/MVP_Settings_Persistence_Polish_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt

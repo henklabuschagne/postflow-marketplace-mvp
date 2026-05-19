@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Web API & Swagger -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.11" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+    
+    <!-- Database -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    
+    <!-- Authentication & JWT -->
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.2.1" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.2.1" />
+    
+    <!-- JSON (Newtonsoft used by 10+ controllers for inline JSON column deserialization) -->
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.11" />
+    
+    <!-- Payment Processing -->
+    <PackageReference Include="Stripe.net" Version="46.4.0" />
+    
+    <!-- Password Hashing (SEC-001 fix: replace SHA256 with BCrypt) -->
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    
+    <!-- PDF Generation -->
+    <PackageReference Include="QuestPDF" Version="2024.12.3" />
+    
+    <!-- Google Drive API -->
+    <PackageReference Include="Google.Apis.Drive.v3" Version="1.68.0.3652" />
+    <PackageReference Include="Google.Apis.Auth" Version="1.68.0" />
+    
+    <!-- Caching - Updated to fix vulnerability -->
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="8.0.1" />
+    
+    <!-- HTTP Resilience (retry, circuit breaker, timeout policies for external API calls) -->
+    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="8.10.0" />
+    
+    <!-- JSON handling - Updated to fix vulnerability -->
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>

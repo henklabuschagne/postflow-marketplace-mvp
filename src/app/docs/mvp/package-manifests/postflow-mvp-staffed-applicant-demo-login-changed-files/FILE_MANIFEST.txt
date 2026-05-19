@@ -1,0 +1,5 @@
+src/app/lib/demoAuthPersistence.ts
+src/app/lib/marketplaceStaffingMockService.ts
+src/app/docs/mvp/MVP_Staffed_Applicant_Demo_Login_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt

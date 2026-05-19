@@ -1,0 +1,8 @@
+FILE_MANIFEST.txt
+IMPORT_EXPORT_CHECKLIST.md
+src/app/components/project/CreateProjectDialog.tsx
+src/app/docs/mvp/MVP_New_Production_Marketplace_Listing_Bridge_Spec.md
+src/app/lib/marketplaceStaffingMockService.ts
+src/app/lib/mockMvpStateService.ts
+src/app/lib/newProductionMarketplaceBridgeService.ts
+src/app/lib/publicMarketplaceService.ts

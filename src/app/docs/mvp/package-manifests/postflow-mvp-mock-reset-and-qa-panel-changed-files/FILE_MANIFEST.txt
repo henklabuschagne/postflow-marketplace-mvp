@@ -1,0 +1,6 @@
+src/app/lib/mockMvpStateService.ts
+src/app/components/admin/MockMvpQaPanel.tsx
+src/app/components/layouts/ProtectedLayout.tsx
+src/app/docs/mvp/MVP_Mock_Reset_QA_Panel_Spec.md
+IMPORT_EXPORT_CHECKLIST.md
+FILE_MANIFEST.txt
